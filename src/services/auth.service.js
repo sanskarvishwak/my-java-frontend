@@ -1,7 +1,7 @@
 import api from "./api";
 
 const register = (name, email, password, role) => {
-    return api.post("/auth/signup", {
+    return api.post("api/auth/signup", {
         name,
         email,
         password,
@@ -11,7 +11,7 @@ const register = (name, email, password, role) => {
 
 const login = (email, password) => {
     return api
-        .post("/auth/signin", {
+        .post("api/auth/signin", {
             email,
             password,
         })
